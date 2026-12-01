@@ -4,6 +4,9 @@ An AI-powered interview preparation platform that helps candidates prepare for j
 
 Built using the MERN stack and Google Gemini AI.
 
+## 🎥 Project Demo
+https://github.com/user-attachments/assets/880a6611-271e-4c00-8cb3-d103de6a1171
+
 ## 🌟 Overview
 
 Preparing for interviews can be overwhelming, especially when candidates are unsure about which skills to focus on or what questions they might encounter.
